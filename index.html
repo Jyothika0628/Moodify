@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moodify - Mood Based Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Moodify 😊</h1>
+    <p class="subtitle">How are you feeling today?</p>
+
+    <input type="range" id="moodSlider" min="0" max="4" value="2" />
+    <div id="moodEmoji">😐</div>
+
+    <div id="quoteBox">
+      <p id="quote">Slide to select your mood and get a quote!</p>
+    </div>
+
+    <button onclick="generateQuote()">Generate Quote</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
